@@ -5,7 +5,7 @@ y = np.array([5., 8., 11., 14., 17.])
 
 w = 0.0
 b = 0.0
-learning_rate = 0.055
+learning_rate = 0.5
 epochs = 1000
 
 
